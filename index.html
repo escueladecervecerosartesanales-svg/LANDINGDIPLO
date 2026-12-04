@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diplomado en Ciencia y Tecnología Cervecera | E.C.A. Online — 4ª Generación</title>
+<meta name="description" content="Diplomado en Ciencia y Tecnología Cervecera 100% online, 6 meses de duración. Una clase cada semana en tu email. Inscripciones abiertas hasta el 11 de diciembre. Descuento especial para los primeros 10 inscritos.">
+<style>
+  :root{
+    --negro:#0b0906;
+    --negro2:#14100a;
+    --card:#1a140c;
+    --oro:#d4a017;
+    --oro-claro:#f5d67b;
+    --oro-texto:#e8b93c;
+    --crema:#f7edd4;
+    --gris:#c9bda3;
+    --verde:#25D366;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--negro);
+    color:var(--crema);
+    font-family:'Segoe UI',Tahoma,Verdana,Arial,sans-serif;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+  /* ===== Barra superior urgencia ===== */
+  .topbar{
+    background:linear-gradient(90deg,#8a5a00,var(--oro),#8a5a00);
+    color:#1a1206;
+    text-align:center;
+    font-weight:700;
+    padding:10px 14px;
+    font-size:clamp(.8rem,2.2vw,1rem);
+    letter-spacing:.3px;
+  }
+  .topbar .tachado{text-decoration:line-through;opacity:.75}
+
+  /* ===== HERO ===== */
+  header.hero{
+    position:relative;
+    text-align:center;
+    padding:70px 20px 60px;
+    background:
+      radial-gradient(ellipse at 50% 0%,rgba(212,160,23,.14),transparent 60%),
+      linear-gradient(180deg,#0b0906 0%,#14100a 100%);
+    border-bottom:2px solid rgba(212,160,23,.35);
+  }
+  .sello{
+    width:110px;height:110px;margin:0 auto 18px;
+    border:3px solid var(--oro);
+    border-radius:50%;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:radial-gradient(circle,#1a140c,#0b0906);
+    box-shadow:0 0 30px rgba(212,160,23,.35);
+    font-weight:800;letter-spacing:2px;
+  }
+  .sello .vaso{font-size:2.4rem;line-height:1}
+  .sello small{font-size:.6rem;color:var(--oro-claro);letter-spacing:3px;margin-top:4px}
+  .ribbon{
+    display:inline-block;
+    background:linear-gradient(180deg,#f0d78a,#c8961c);
+    color:#241703;
+    font-weight:800;
+    padding:6px 28px;
+    clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,10px 100%,0 50%);
+    letter-spacing:2px;
+    font-size:clamp(.85rem,2.5vw,1.05rem);
+    margin-bottom:22px;
+  }
+  h1{
+    font-size:clamp(1.9rem,6vw,3.4rem);
+    line-height:1.15;
+    letter-spacing:1px;
+  }
+  h1 .linea1{color:#fff;display:block;font-weight:700}
+  h1 .linea2{display:block;font-weight:800}
+  .grad-oro{
+    background:linear-gradient(180deg,#f7e39b 0%,#e8b93c 45%,#a9750e 90%);
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:var(--oro-texto);
+  }
+  .hero-sub{
+    color:var(--gris);
+    max-width:640px;margin:18px auto 0;
+    font-size:clamp(.95rem,2.6vw,1.1rem);
+  }
+  .badges{
+    display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:28px;
+  }
+  .badge{
+    display:flex;align-items:center;gap:10px;
+    border:1px solid rgba(212,160,23,.55);
+    background:rgba(212,160,23,.08);
+    border-radius:10px;
+    padding:10px 18px;
+    font-size:clamp(.85rem,2.4vw,1rem);
+  }
+  .badge b{color:var(--oro-claro)}
+  .badge .ico{font-size:1.4rem}
+
+  /* ===== Botones ===== */
+  .cta-zone{margin-top:34px;display:flex;flex-direction:column;align-items:center;gap:14px}
+  .btn-wa{
+    display:inline-flex;align-items:center;gap:12px;
+    background:linear-gradient(180deg,#2fe371,#1da851);
+    color:#06290f;font-weight:800;
+    font-size:clamp(1rem,3vw,1.2rem);
+    padding:16px 34px;border-radius:50px;
+    text-decoration:none;
+    box-shadow:0 6px 24px rgba(37,211,102,.35);
+    transition:transform .2s;
+  }
+  .btn-wa:hover{transform:translateY(-2px)}
+  .btn-wa svg{width:24px;height:24px;fill:#06290f}
+  .btn-oro{
+    display:inline-flex;align-items:center;gap:10px;
+    background:linear-gradient(180deg,#f0d78a,#c8961c);
+    color:#241703;font-weight:800;
+    font-size:clamp(.95rem,2.8vw,1.1rem);
+    padding:14px 30px;border-radius:50px;
+    text-decoration:none;
+    box-shadow:0 6px 24px rgba(212,160,23,.3);
+    transition:transform .2s;
+  }
+  .btn-oro:hover{transform:translateY(-2px)}
+  .cta-note{color:var(--gris);font-size:.9rem}
+
+  /* ===== Secciones ===== */
+  section{padding:64px 0}
+  .sec-title{
+    text-align:center;
+    font-size:clamp(1.5rem,4.5vw,2.2rem);
+    font-weight:800;
+    margin-bottom:8px;
+  }
+  .sec-sub{text-align:center;color:var(--gris);max-width:620px;margin:0 auto 40px;font-size:clamp(.9rem,2.5vw,1.05rem)}
+  .divider{
+    width:120px;height:3px;margin:14px auto 0;
+    background:linear-gradient(90deg,transparent,var(--oro),transparent);
+    border:none;
+  }
+
+  /* ===== Oferta / precios ===== */
+  #precios{background:linear-gradient(180deg,#14100a,#0b0906)}
+  .planes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px;max-width:900px;margin:0 auto}
+  .plan{
+    background:var(--card);
+    border:1px solid rgba(212,160,23,.35);
+    border-radius:16px;
+    padding:32px 26px;
+    text-align:center;
+    position:relative;
+    display:flex;flex-direction:column;
+  }
+  .plan.destacado{
+    border:2px solid var(--oro);
+    box-shadow:0 0 40px rgba(212,160,23,.25);
+    background:linear-gradient(180deg,#221a0e,#1a140c);
+  }
+  .plan .etiqueta{
+    position:absolute;top:-16px;left:50%;transform:translateX(-50%);
+    background:linear-gradient(90deg,#e8b93c,#f5d67b);
+    color:#241703;font-weight:800;font-size:.8rem;
+    padding:6px 18px;border-radius:30px;white-space:nowrap;
+    letter-spacing:.5px;
+  }
+  .plan h3{color:var(--oro-claro);font-size:1.15rem;margin-bottom:6px;letter-spacing:1px}
+  .plan .tipo{color:var(--gris);font-size:.9rem;margin-bottom:16px}
+  .precio-antes{color:#8d8064;text-decoration:line-through;font-size:1.05rem}
+  .precio-hoy{
+    font-size:clamp(2.2rem,7vw,3rem);
+    font-weight:800;
+    margin:4px 0 2px;
+  }
+  .precio-moneda{font-size:1rem;color:var(--gris);font-weight:400}
+  .plan ul{
+    list-style:none;margin:20px 0;text-align:left;flex:1;
+  }
+  .plan ul li{
+    padding:7px 0 7px 28px;position:relative;
+    font-size:.95rem;color:#e6dcc4;
+    border-bottom:1px dashed rgba(212,160,23,.18);
+  }
+  .plan ul li:last-child{border-bottom:none}
+  .plan ul li::before{content:"✔";position:absolute;left:0;color:var(--oro);font-weight:700}
+  .plan .btn-oro,.plan .btn-wa{justify-content:center;width:100%}
+  .ahorro{
+    display:inline-block;margin-bottom:14px;
+    background:rgba(37,211,102,.12);
+    border:1px solid rgba(37,211,102,.5);
+    color:#7ee2a0;font-weight:700;font-size:.85rem;
+    padding:4px 14px;border-radius:20px;
+  }
+
+  /* ===== Cómo funciona ===== */
+  #como{background:#0b0906}
+  .pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;max-width:960px;margin:0 auto}
+  .paso{
+    background:var(--card);border:1px solid rgba(212,160,23,.3);
+    border-radius:14px;padding:28px 22px;text-align:center;
+  }
+  .paso .num{
+    width:52px;height:52px;margin:0 auto 14px;
+    border-radius:50%;border:2px solid var(--oro);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.4rem;font-weight:800;color:var(--oro-claro);
+    background:rgba(212,160,23,.1);
+  }
+  .paso h4{color:var(--oro-claro);margin-bottom:8px;font-size:1.05rem}
+  .paso p{color:var(--gris);font-size:.92rem}
+
+  /* ===== Temario ===== */
+  #temario{background:linear-gradient(180deg,#14100a,#0b0906)}
+  .temario-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:12px;max-width:960px;margin:0 auto;
+  }
+  .modulo{
+    display:flex;align-items:flex-start;gap:14px;
+    background:rgba(212,160,23,.05);
+    border:1px solid rgba(212,160,23,.22);
+    border-radius:10px;
+    padding:14px 16px;
+    transition:border-color .2s;
+  }
+  .modulo:hover{border-color:var(--oro)}
+  .modulo .n{
+    min-width:40px;height:40px;
+    display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,#f0d78a,#c8961c);
+    color:#241703;font-weight:800;border-radius:8px;
+    font-size:.95rem;
+  }
+  .modulo h4{font-size:.95rem;color:#f2e8cf;line-height:1.35;font-weight:600}
+  .modulo small{color:#9d9074;font-size:.78rem;display:block;margin-top:2px}
+  .proyecto-final{
+    max-width:960px;margin:26px auto 0;
+    border:2px dashed var(--oro);
+    border-radius:14px;
+    padding:24px 22px;
+    display:flex;gap:16px;align-items:flex-start;
+    background:rgba(212,160,23,.07);
+  }
+  .proyecto-final .ico{font-size:2rem}
+  .proyecto-final h4{color:var(--oro-claro);margin-bottom:4px}
+  .proyecto-final p{color:var(--gris);font-size:.95rem}
+
+  /* ===== Urgencia ===== */
+  #cierre .caja-urg{
+    max-width:760px;margin:0 auto;
+    border:2px solid var(--oro);
+    border-radius:18px;
+    background:linear-gradient(180deg,#221a0e,#160f08);
+    padding:40px 26px;
+    text-align:center;
+    box-shadow:0 0 50px rgba(212,160,23,.2);
+  }
+  .fecha-limite{
+    display:inline-block;
+    background:linear-gradient(90deg,#c0392b,#e74c3c);
+    color:#fff;font-weight:800;
+    padding:8px 22px;border-radius:30px;
+    margin-bottom:18px;
+    font-size:clamp(.85rem,2.5vw,1rem);
+    letter-spacing:.5px;
+  }
+  .caja-urg h3{font-size:clamp(1.3rem,4vw,1.8rem);margin-bottom:12px}
+  .caja-urg p{color:var(--gris);max-width:560px;margin:0 auto 24px}
+
+  /* ===== FAQ ===== */
+  #faq{background:#0b0906}
+  .faq-lista{max-width:760px;margin:0 auto}
+  details{
+    background:var(--card);
+    border:1px solid rgba(212,160,23,.3);
+    border-radius:10px;
+    margin-bottom:12px;
+    overflow:hidden;
+  }
+  summary{
+    cursor:pointer;
+    padding:16px 20px;
+    font-weight:700;color:var(--oro-claro);
+    list-style:none;
+    display:flex;justify-content:space-between;align-items:center;
+    font-size:clamp(.9rem,2.5vw,1rem);
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.4rem;color:var(--oro)}
+  details[open] summary::after{content:"−"}
+  details p{padding:0 20px 16px;color:var(--gris);font-size:.95rem}
+
+  footer{
+    border-top:1px solid rgba(212,160,23,.3);
+    padding:34px 20px 44px;
+    text-align:center;
+    color:#9d9074;
+    font-size:.85rem;
+    background:#080604;
+  }
+  footer .logo-mini{
+    font-weight:800;color:var(--oro);letter-spacing:3px;margin-bottom:8px;
+  }
+  footer a{color:var(--oro-claro);text-decoration:none}
+
+  /* flotante WhatsApp */
+  .wa-flotante{
+    position:fixed;right:18px;bottom:18px;z-index:99;
+    width:60px;height:60px;border-radius:50%;
+    background:#25D366;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 4px 18px rgba(0,0,0,.5);
+    transition:transform .2s;
+  }
+  .wa-flotante:hover{transform:scale(1.08)}
+  .wa-flotante svg{width:32px;height:32px;fill:#fff}
+
+  @media(max-width:640px){
+    .badges{flex-direction:column;align-items:stretch}
+    .badge{justify-content:center}
+    section{padding:48px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">🔥 <span class="tachado">$12,000</span> — Primeros 10 inscritos pagan solo <b>$6,300</b> · Inscripciones cierran el <b>11 de diciembre</b></div>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="sello">
+    <span class="vaso">🍺</span>
+    <small>E.C.A.</small>
+    <small>ONLINE</small>
+  </div>
+  <div class="ribbon">4ª GENERACIÓN</div>
+  <h1>
+    <span class="linea1">DIPLOMADO EN</span>
+    <span class="linea2 grad-oro">CIENCIA Y TECNOLOGÍA CERVECERA</span>
+  </h1>
+  <p class="hero-sub">Formación especializada en elaboración, control de calidad, microbiología y procesos cerveceros. Una clase en tu email cada semana durante 6 meses.</p>
+
+  <div class="badges">
+    <div class="badge"><span class="ico">💻</span><span><b>Modalidad</b> 100% Online</span></div>
+    <div class="badge"><span class="ico">📅</span><span><b>6 meses</b> de duración</span></div>
+    <div class="badge"><span class="ico">📧</span><span><b>1 clase semanal</b> en tu correo</span></div>
+    <div class="badge"><span class="ico">🎓</span><span><b>24 módulos</b> + proyecto final</span></div>
+  </div>
+
+  <div class="cta-zone">
+    <a class="btn-wa" href="https://wa.me/524921344124?text=Hola%2C%20quiero%20informes%20e%20inscribirme%20al%20Diplomado%20en%20Ciencia%20y%20Tecnolog%C3%ADa%20Cervecera%20(4%C2%AA%20Generaci%C3%B3n)."
+       target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.7 6L4 29l8.2-1.6c1.2.6 2.5.9 3.8.9 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.2 0-2.4-.3-3.4-.9l-.6-.3-4.4.9.9-4.3-.4-.6c-1-1.6-1.5-3.4-1.5-5.3 0-5 4.1-9.1 9.1-9.1s9.1 4.1 9.1 9.1-3.8 10.5-8.8 10.5zm5-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.5-.7-2.5-1.3-3.5-3-.3-.5.3-.5.7-1.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.5-.4-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.8.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>
+      Inscribirme por WhatsApp
+    </a>
+    <span class="cta-note">📱 Informes e inscripción: <b>492 134 4124</b></span>
+  </div>
+</header>
+
+<!-- ============ PRECIOS ============ -->
+<section id="precios">
+  <h2 class="sec-title">Inversión <span class="grad-oro">de Inscripción</span></h2>
+  <hr class="divider">
+  <p class="sec-sub">La <b style="color:var(--oro-claro)">primera mensualidad cubre la inscripción</b>. Elige pagar el diplomado completo o en pagos mensuales.</p>
+
+  <div class="planes">
+    <!-- Plan con descuento -->
+    <div class="plan destacado">
+      <span class="etiqueta">⭐ PRIMEROS 10 INSCRITOS</span>
+      <h3>PAGO TOTAL CON DESCUENTO</h3>
+      <p class="tipo">Solo para las primeras 10 personas</p>
+      <span class="precio-antes">$12,000 MXN</span>
+      <div class="precio-hoy grad-oro">$6,300 <span class="precio-moneda">MXN</span></div>
+      <span class="ahorro">Ahorras $5,700 pesos</span>
+      <ul>
+        <li>Acceso a las <b>24 módulos</b> del diplomado</li>
+        <li>Una clase en tu email cada semana por 6 meses</li>
+        <li>La primera mensualidad cubre la inscripción</li>
+        <li>Proyecto final incluido</li>
+      </ul>
+      <a class="btn-wa" href="https://wa.me/524921344124?text=Hola%2C%20quiero%20aprovechar%20el%20descuento%20de%20primeros%2010%20inscritos%20(pago%20total%20%246%2C300%20MXN)%20del%20Diplomado%20en%20Ciencia%20y%20Tecnolog%C3%ADa%20Cervecera."
+         target="_blank" rel="noopener">Apartar mi lugar — $6,300</a>
+    </div>
+
+    <!-- Plan mensual -->
+    <div class="plan">
+      <h3>PAGO MENSUAL CON DESCUENTO</h3>
+      <p class="tipo">Primeros 10 inscritos · pagos flexibles</p>
+      <span class="precio-antes">$2,100 / mes</span>
+      <div class="precio-hoy grad-oro">$1,200 <span class="precio-moneda">MXN / mes</span></div>
+      <span class="ahorro">Inscripción incluida</span>
+      <ul>
+        <li>La <b>primera mensualidad cubre la inscripción</b></li>
+        <li>Una clase en tu email cada semana por 6 meses</li>
+        <li>Acceso a las <b>24 módulos</b> del diplomado</li>
+        <li>Proyecto final incluido</li>
+      </ul>
+      <a class="btn-wa" href="https://wa.me/524921344124?text=Hola%2C%20quiero%20inscribirme%20con%20pago%20mensual%20de%20%241%2C200%20MXN%20al%20Diplomado%20en%20Ciencia%20y%20Tecnolog%C3%ADa%20Cervecera."
+         target="_blank" rel="noopener">Inscribirme — $1,200 / mes</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÓMO FUNCIONA ============ -->
+<section id="como">
+  <h2 class="sec-title">¿Cómo <span class="grad-oro">funciona?</span></h2>
+  <hr class="divider">
+  <p class="sec-sub">Aprende a tu ritmo, desde donde estés, con clases semanales directamente en tu correo electrónico.</p>
+  <div class="pasos">
+    <div class="paso">
+      <div class="num">1</div>
+      <h4>Te inscribes por WhatsApp</h4>
+      <p>Escríbenos al <b>492 134 4124</b> y aparta tu lugar. La primera mensualidad cubre tu inscripción al diplomado.</p>
+    </div>
+    <div class="paso">
+      <div class="num">2</div>
+      <h4>Recibes tu acceso</h4>
+      <p>Registramos tu email y quedas inscrito en la 4ª Generación del diplomado.</p>
+    </div>
+    <div class="paso">
+      <div class="num">3</div>
+      <h4>Una clase cada semana</h4>
+      <p>Cada semana recibirás en tu email una clase nueva en video, durante 6 meses continuos.</p>
+    </div>
+    <div class="paso">
+      <div class="num">4</div>
+      <h4>Proyecto final</h4>
+      <p>Al concluir los 24 módulos desarrollas tu proyecto final para consolidar todo lo aprendido.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEMARIO ============ -->
+<section id="temario">
+  <h2 class="sec-title">Temario del <span class="grad-oro">Diplomado</span></h2>
+  <hr class="divider">
+  <p class="sec-sub">24 módulos especializados que cubren todo el proceso cervecero: de la historia y la materia prima, hasta el control de calidad y la formulación avanzada.</p>
+
+  <div class="temario-grid">
+    <div class="modulo"><span class="n">01</span><div><h4>Introducción al Diplomado</h4><small>Clases 1.1 y 1.2</small></div></div>
+    <div class="modulo"><span class="n">02</span><div><h4>Historia Cervecera</h4><small>Clases 2.1 y 2.2</small></div></div>
+    <div class="modulo"><span class="n">03</span><div><h4>Términos Cerveceros</h4><small>Clases 3.1 y 3.2</small></div></div>
+    <div class="modulo"><span class="n">04</span><div><h4>Estilos Cerveceros</h4><small>Clase 4</small></div></div>
+    <div class="modulo"><span class="n">05</span><div><h4>Malta Cervecera</h4><small>Clases 5.1 y 5.2</small></div></div>
+    <div class="modulo"><span class="n">06</span><div><h4>Lúpulo Cervecero</h4><small>Clases 6.1 y 6.2</small></div></div>
+    <div class="modulo"><span class="n">07</span><div><h4>Química del Agua Cervecera</h4><small>Clases 7.1, 7.2 y 7.3</small></div></div>
+    <div class="modulo"><span class="n">08</span><div><h4>Levadura Cervecera · Microbiología I</h4><small>Clases 8.1 y 8.2</small></div></div>
+    <div class="modulo"><span class="n">09</span><div><h4>Molienda Cervecera</h4><small>Clase 9</small></div></div>
+    <div class="modulo"><span class="n">10</span><div><h4>Maceración</h4><small>Clases 10.1 y 10.2</small></div></div>
+    <div class="modulo"><span class="n">11</span><div><h4>Hervido</h4><small>Clase 11</small></div></div>
+    <div class="modulo"><span class="n">12</span><div><h4>Fermentación</h4><small>Clases 12.1 y 12.2</small></div></div>
+    <div class="modulo"><span class="n">13</span><div><h4>Maduración y Embotellado</h4><small>Clases 13.1 y 13.2</small></div></div>
+    <div class="modulo"><span class="n">14</span><div><h4>Carbonatación Forzada</h4><small>Clase 14</small></div></div>
+    <div class="modulo"><span class="n">15</span><div><h4>Cerveza Cannábica</h4><small>Clases 15.1 y 15.2</small></div></div>
+    <div class="modulo"><span class="n">16</span><div><h4>Honey Beer</h4><small>Clase 16</small></div></div>
+    <div class="modulo"><span class="n">17</span><div><h4>Formulación Nivel 2</h4><small>Clases 17.1 y 17.2</small></div></div>
+    <div class="modulo"><span class="n">18</span><div><h4>Diseño de Oktoberfest y Viena</h4><small>Clase 18</small></div></div>
+    <div class="modulo"><span class="n">19</span><div><h4>Corrección de Errores Típicos</h4><small>Clase 19</small></div></div>
+    <div class="modulo"><span class="n">20</span><div><h4>Normatividad Cervecera</h4><small>Clase 20</small></div></div>
+    <div class="modulo"><span class="n">21</span><div><h4>Técnicas Cerveceras</h4><small>Clases 21.1 y 21.2</small></div></div>
+    <div class="modulo"><span class="n">22</span><div><h4>Maridaje de Cervezas</h4><small>Clase 22</small></div></div>
+    <div class="modulo"><span class="n">23</span><div><h4>Elaboración de Hard Seltzer</h4><small>Clases 23.1 y 23.2</small></div></div>
+    <div class="modulo"><span class="n">24</span><div><h4>Control de Proceso Cervecero</h4><small>Clase 24</small></div></div>
+  </div>
+
+  <div class="proyecto-final">
+    <span class="ico">🎓</span>
+    <div>
+      <h4>Proyecto Final</h4>
+      <p>Al terminar los 24 módulos aplicarás todo lo aprendido en un proyecto final integrador, siguiendo la guía oficial del diplomado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ URGENCIA / CIERRE ============ -->
+<section id="cierre">
+  <div class="caja-urg">
+    <span class="fecha-limite">⏰ Inscripciones abiertas SOLO hasta el 11 de diciembre</span>
+    <h3 class="grad-oro">¡Cupo limitado — 4ª Generación!</h3>
+    <p>El descuento especial aplica únicamente para las <b style="color:var(--oro-claro)">primeras 10 personas inscritas</b>: pago total de <b style="color:var(--oro-claro)">$6,300 MXN</b> (en lugar de $12,000) o mensualidades de <b style="color:var(--oro-claro)">$1,200 MXN</b> (en lugar de $2,100). Después de esa fecha cierra el periodo de inscripción.</p>
+    <a class="btn-oro" href="https://wa.me/524921344124?text=Hola%2C%20quiero%20informes%20para%20inscribirme%20antes%20del%2011%20de%20diciembre%20al%20Diplomado%20en%20Ciencia%20y%20Tecnolog%C3%ADa%20Cervecera."
+       target="_blank" rel="noopener">📲 Quiero mi lugar antes del 11 de diciembre</a>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <h2 class="sec-title">Preguntas <span class="grad-oro">frecuentes</span></h2>
+  <hr class="divider">
+  <div class="faq-lista">
+    <details>
+      <summary>¿Cuánto cuesta el diplomado?</summary>
+      <p>El precio regular es de <b>$12,000 MXN</b> pago total, o <b>$2,100 MXN</b> en pagos mensuales. Las <b>primeras 10 personas inscritas</b> obtienen el precio especial: <b>$6,300 MXN</b> pago total o <b>$1,200 MXN al mes</b>.</p>
+    </details>
+    <details>
+      <summary>¿Cómo funciona el pago de inscripción?</summary>
+      <p>La <b>primera mensualidad cubre la inscripción</b>: al pagar tu primer mes ya quedas oficialmente inscrito en el diplomado, sin costos adicionales.</p>
+    </details>
+    <details>
+      <summary>¿Cómo recibo las clases?</summary>
+      <p>Recibirás <b>una clase enviada a tu email cada semana durante 6 meses</b>. Cada clase es una lección en video que puedes ver a tu ritmo y repetir las veces que necesites.</p>
+    </details>
+    <details>
+      <summary>¿Necesito experiencia previa?</summary>
+      <p>No. El diplomado inicia desde la introducción, la historia y los términos cerveceros, y avanza progresivamente hasta microbiología, química del agua y formulación nivel 2.</p>
+    </details>
+    <details>
+      <summary>¿Hasta cuándo están abiertas las inscripciones?</summary>
+      <p>Las inscripciones están abiertas <b>solo hasta el 11 de diciembre</b>. Además, el descuento de primeros 10 inscritos es limitado, así que te recomendamos apartar tu lugar cuanto antes.</p>
+    </details>
+    <details>
+      <summary>¿Cómo me inscribo o pido informes?</summary>
+      <p>Escríbenos por WhatsApp al <b>492 134 4124</b> y con gusto te damos todos los detalles y procesamos tu inscripción.</p>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="logo-mini">E.C.A. · ONLINE</div>
+  <p>Diplomado en Ciencia y Tecnología Cervecera — 4ª Generación</p>
+  <p>Modalidad 100% online · 6 meses de duración · Informes: WhatsApp <a href="https://wa.me/524921344124" target="_blank" rel="noopener">492 134 4124</a></p>
+</footer>
+
+<a class="wa-flotante" href="https://wa.me/524921344124?text=Hola%2C%20quiero%20informes%20del%20Diplomado%20en%20Ciencia%20y%20Tecnolog%C3%ADa%20Cervecera."
+   target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.7 6L4 29l8.2-1.6c1.2.6 2.5.9 3.8.9 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.2 0-2.4-.3-3.4-.9l-.6-.3-4.4.9.9-4.3-.4-.6c-1-1.6-1.5-3.4-1.5-5.3 0-5 4.1-9.1 9.1-9.1s9.1 4.1 9.1 9.1-3.8 10.5-8.8 10.5zm5-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.5-.7-2.5-1.3-3.5-3-.3-.5.3-.5.7-1.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.5-.4-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.8.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+</body>
+</html>
